@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ร้านขายเสื้อแฟชั่น</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #444;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price {
+    color: red;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+button {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff6600;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>👕 ร้านขายเสื้อแฟชั่น</h1>
+</header>
+
+<nav>
+    <a href="#">หน้าแรก</a>
+    <a href="#">สินค้า</a>
+    <a href="#">ติดต่อเรา</a>
+</nav>
+
+<div class="container">
+
+    <div class="product">
+        <img src="https://via.placeholder.com/300x300" alt="เสื้อยืดสีขาว">
+        <h3>เสื้อยืดสีขาว</h3>
+        <p class="price">฿199</p>
+        <button>สั่งซื้อ</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/300x300" alt="เสื้อยืดสีดำ">
+        <h3>เสื้อยืดสีดำ</h3>
+        <p class="price">฿249</p>
+        <button>สั่งซื้อ</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/300x300" alt="เสื้อฮู้ด">
+        <h3>เสื้อฮู้ดแฟชั่น</h3>
+        <p class="price">฿599</p>
+        <button>สั่งซื้อ</button>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 ร้านขายเสื้อแฟชั่น | ติดต่อ: 099-999-9999
+</footer>
+
+</body>
+</html>
